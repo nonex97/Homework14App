@@ -23,6 +23,7 @@ namespace Homework14
                 if (i == 73)
                 {
                     throw new Exception("There was an error.");
+
                 }
             }
         }
